@@ -1,0 +1,12 @@
+node_modules/
+.env
+*.log
+sessions/
+auth_info_multi.json
+credentials.json
+.DS_Store
+dist/
+build/
+coverage/
+temp/
+downloads/
